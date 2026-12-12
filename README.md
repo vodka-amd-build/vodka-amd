@@ -1,4 +1,4 @@
-# vodka-rdna
+# vodka-amd
 
 VODKA made to run on **AMD Radeon cards**. VODKA is skuza's fast fork of `larp`, the Xbox Series compatibility layer, and it supports NVIDIA only: on AMD it crashes while compiling shaders. This fork fixes that. It runs the Xbox Series version of the game on a Windows PC from **your own copy**.
 
